@@ -26,16 +26,6 @@ Currently exploring Data Analytics, Machine Learning, and Software Development.
 - Performed statistical hypothesis testing and exploratory data analysis.
 - Developed an interactive Tableau dashboard.
 
-**2. Credit Risk Classification**
-- Developed machine learning models using Logistic Regression and Random Forest.
-- Performed SQL-based feature engineering.
-- Achieved 76.7% default recall using Logistic Regression.
-- Deployed the model using AWS SageMaker and Flask.
-
-**3. SnapCart – E-Commerce Platform**
-- Developed a full-stack e-commerce application using Flask.
-- Integrated Razorpay payment processing.
-- Implemented automated deployment using GitHub Actions and AWS Elastic Beanstalk.
 
 ### 💼 Experience & Leadership
 
